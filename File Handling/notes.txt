@@ -1,0 +1,2 @@
+Hello I am at zenith school of ai.We enjoy to code and make new things out of scratch.
+Currently we are learning file handling in python.
