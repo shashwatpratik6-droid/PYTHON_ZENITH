@@ -6,3 +6,7 @@ for i in range(len(l)):
         ev.append(l[i])
     else:
         odd.append(l[i])
+x = sorted(ev)+sorted(odd)
+for i in range(len(l)):
+    l[i]=x[i]
+print(l)
