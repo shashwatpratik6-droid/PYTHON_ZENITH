@@ -15,7 +15,12 @@
 #     i += 1
 # print(total)
 
-a, b = 42, 30
-while b:
-    a, b = b, a % b
-print(a, b)
+# a, b = 42, 30
+# while b:
+#     a, b = b, a % b
+# print(a, b)
+
+d = {"a": 2, "b": 5}
+d["a"] = d.get("a", 0) + 4
+d["c"] = d.get("c", 0) + d["b"]
+print(d["a"], d["c"], len(d))
