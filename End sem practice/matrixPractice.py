@@ -16,7 +16,7 @@ while a<c:
         k+=1
     d=0
     while d<r:
-        total+=matrix[k][a]
+        total+=matrix[d][a]
         d+=1
     newMatrix.append(total)
     a+=1
@@ -24,7 +24,7 @@ while a<c:
 
 n = 0
 while n<len(newMatrix):
-    print(newMatrix[n],end="")
+    print(newMatrix[n],end=" ")
     n+=1
 
     
