@@ -16,6 +16,7 @@ for num in range(r+c-1):
                 total+=matrix[i][j]               
     num+=1
     diagonal.append(total)
-for num in diagonal:
-    print(num,end=" ")
+print(*diagonal)
+# for num in diagonal:
+#     print(num,end="")
 
