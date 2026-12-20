@@ -17,4 +17,5 @@ if s>1000:
     print(f"{su:.2f}")
 else:
     print(f"{s:.2f}")
-    
+
+# agar second greatest find karna hai to hum pehle ek list me se greatest find karke remove kar denge uske baad phir se greatest find kar denge jise hume second greatest mil jayega
