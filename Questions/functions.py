@@ -20,3 +20,8 @@ def gcd(a, b):
     while b:
         a, b = b, a % b
     return a
+
+
+def is_palindrome(text):
+    """Return whether text reads the same forwards and backwards."""
+    return text == text[::-1]
